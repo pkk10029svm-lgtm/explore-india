@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incredible India · 3D structure background</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+  /* footer section */
+  
+/* ===== PROFESSIONAL FOOTER ===== */
+
+.footer{
+  background: linear-gradient(135deg, #0b3c5d, #072538);
+  color: white;
+  padding-top: 60px;
+}
+
+.footer-container{
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 40px;
+  padding: 0 6% 40px;
+}
+
+.footer-col h3{
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.footer-col h4{
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: var(--accent);
+}
+
+.footer-col p{
+  line-height: 1.6;
+  color: #d0dbe5;
+}
+
+.footer-col ul{
+  list-style: none;
+}
+
+.footer-col ul li{
+  margin-bottom: 10px;
+  color: #d0dbe5;
+}
+
+.footer-col ul li a{
+  text-decoration: none;
+  color: #d0dbe5;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover{
+  color: var(--accent);
+  padding-left: 5px;
+}
+
+.social-icons{
+  margin-top: 15px;
+}
+
+.social-icons i{
+  font-size: 18px;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons i:hover{
+  color: var(--accent);
+  transform: scale(1.2);
+}
+
+.footer-bottom{
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+    
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+    body {
+      background: #f0f4f8;
+      color: #1e2b37;
+    }
+    /* toast */
+
+    .toast-success{
+  position: fixed;
+  top: 20px;
+  right: -400px;
+  background: #00c851;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: right 0.5s ease;
+  z-index: 9999;
+}
+
+/* show animation */
+.toast-success.show{
+  right: 20px;
+}
+
+    /* ===== VARIABLES ===== */
+    :root {
+      --primary: #0b3c5d;
+      --primary-light: #1e5780;
+      --accent: #f39c12;
+      --accent-glow: #ffb347;
+      --light: #f5f7fa;
+      --dark: #1e2b37;
+      --shadow-sm: 0 15px 35px rgba(0,0,0,0.1);
+      --shadow-hover: 0 30px 50px rgba(0,0,0,0.2);
+      --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    /* explore section */
+
+    /* ===== EXPLORE SECTION ===== */
+
+#explore {
+  background: linear-gradient(135deg, #f5f7fa, #e3edf5);
+}
+
+#explore h2 {
+  text-align: center;
+  font-size: 3rem;
+  color: var(--primary);
+  margin-bottom: 40px;
+}
+
+#explore h2:after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 5px;
+  background: var(--accent);
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+}
+
+.explore-card {
+  background: white;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.explore-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: var(--shadow-hover);
+}
+
+.explore-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.explore-content {
+  padding: 20px;
+}
+
+.explore-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.explore-content p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.explore-content button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 50px;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.explore-content button:hover {
+  background: #e67e22;
+  transform: translateX(5px);
+}
+
+    /* ===== HEADER (glass) ===== */
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      background: rgba(11, 60, 93, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+      transition: var(--transition);
+    }
+    header h1 {
+      color: white;
+      font-size: 1.9rem;
+      letter-spacing: 1px;
+      font-weight: 700;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+    header h1 i {
+      color: var(--accent);
+      margin-right: 6px;
+    }
+    nav a {
+      color: white;
+      margin-left: 28px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      position: relative;
+      transition: 0.3s;
+    }
+    nav a:before {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 10px;
+      transition: 0.3s ease;
+    }
+    nav a:hover:before {
+      width: 100%;
+    }
+    nav a:hover {
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 120px 6% 90px;
+      min-height: 100vh;
+      position: relative;
+    }
+    .container {
+      max-width: 1300px;
+      margin: auto;
+      position: relative;
+      z-index: 5;
+    }
+
+    /* ===== HOME ===== */
+    #home {
+      background: linear-gradient(135deg, rgba(0,20,30,0.7) 0%, rgba(0,0,0,0.5) 100%),
+                  url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=2070&auto=format&fit=crop') center/cover no-repeat fixed;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: white;
+      isolation: isolate;
+    }
+    #home::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 30%, rgba(243,156,18,0.15), transparent 50%);
+      z-index: -1;
+      animation: pulseGlow 6s infinite alternate;
+    }
+    #home h2 {
+      font-size: 4.2rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      text-shadow: 0 5px 25px rgba(0,0,0,0.6);
+      animation: floatIn 1.2s ease-out;
+    }
+    #home p {
+      margin: 25px auto 35px;
+      max-width: 700px;
+      font-size: 1.3rem;
+      background: rgba(0,0,0,0.2);
+      backdrop-filter: blur(5px);
+      padding: 12px 30px;
+      border-radius: 60px;
+      border: 1px solid rgba(255,255,255,0.2);
+      animation: fadeUp 1.2s 0.2s both;
+    }
+    #home button {
+      padding: 16px 48px;
+      background: linear-gradient(145deg, var(--accent), #e67e22);
+      border: none;
+      border-radius: 60px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: white;
+      box-shadow: 0 15px 30px -8px #e67e22;
+      cursor: pointer;
+      transition: 0.3s;
+      animation: fadeUp 1.2s 0.4s both;
+    }
+    #home button:hover {
+      transform: scale(1.07) translateY(-4px);
+      box-shadow: 0 25px 40px -5px #d35400;
+    }
+    #home button i {
+      margin-left: 8px;
+      transition: 0.3s;
+    }
+    #home button:hover i {
+      transform: translateX(6px);
+    }
+
+    /* ===== ABOUT (moving particles) ===== */
+    #about {
+      background: #ffffff;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    #about-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 0;
+      pointer-events: none;
+    }
+    #about .container { position: relative; z-index: 5; }
+    #about h2 {
+      text-align: center;
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 30px;
+      animation: gentleFloat 4s infinite alternate ease-in-out;
+    }
+    #about h2:after {
+      content: '';
+      display: block;
+      width: 100px;
+      height: 5px;
+      background: var(--accent);
+      margin: 16px auto 0;
+      border-radius: 10px;
+    }
+    #about p {
+      max-width: 1000px;
+      margin: 30px auto 0;
+      text-align: center;
+      line-height: 2;
+      font-size: 1.2rem;
+      color: #2c3e50;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(8px);
+      padding: 35px 45px;
+      border-radius: 80px 20px 80px 20px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(255,255,255,0.8);
+      animation: gentleFloat 5s infinite alternate-reverse ease-in-out;
+    }
+    @keyframes gentleFloat {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-8px); }
+    }
+
+    /* ===== SERVICES with 3D STRUCTURE BACKGROUND ===== */
+    #services {
+      background: #0f1a27;  /* deep fallback */
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    /* Three.js canvas for 3D structure */
+    #services-3d-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 0;
+      pointer-events: none;  /* so cards are clickable */
+      opacity: 0.7;          /* blend nicely with content */
+    }
+    #services .container {
+      position: relative;
+      z-index: 5;
+    }
+    #services h2 {
+      text-align: center;
+      font-size: 3rem;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 30px;
+      text-shadow: 0 4px 15px rgba(0,0,0,0.7);
+    }
+    #services h2:after {
+      content: '';
+      display: block;
+      width: 100px;
+      height: 5px;
+      background: var(--accent);
+      margin: 16px auto 0;
+      border-radius: 10px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      margin-top: 60px;
+    }
+    .card {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      padding: 45px 30px;
+      border-radius: 40px 20px 40px 20px;
+      text-align: center;
+      box-shadow: 0 40px 50px -20px rgba(0,0,0,0.5);
+      transition: all 0.3s ease-out;
+      border: 1px solid rgba(255,255,255,0.6);
+      animation: cardFadeIn 0.8s backwards;
+      color: #1e2b37;
+    }
+    .card:nth-child(1) { animation-delay: 0.1s; }
+    .card:nth-child(2) { animation-delay: 0.3s; }
+    .card:nth-child(3) { animation-delay: 0.5s; }
+    .card i {
+      font-size: 3.5rem;
+      color: var(--accent);
+      margin-bottom: 25px;
+      text-shadow: 0 10px 15px rgba(243,156,18,0.3);
+    }
+    .card h3 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 15px;
+    }
+    .card:hover {
+      transform: translateY(-20px) rotateX(2deg) rotateY(2deg) scale(1.02);
+      box-shadow: 0 50px 70px -10px #00000080;
+      background: white;
+      border-color: var(--accent);
+    }
+    .card:hover i {
+      transform: scale(1.2) rotate(5deg);
+      color: var(--primary);
+    }
+
+    /* ===== AUTH ===== */
+    #auth {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at 70% 20%, #d4e2ed, #b0c9da);
+    }
+    .auth-box {
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      width: 100%;
+      max-width: 960px;
+      display: flex;
+      border-radius: 50px 20px 50px 20px;
+      overflow: hidden;
+      box-shadow: 0 50px 80px -20px #0a1f2e;
+      animation: floatIn 1s;
+      border: 1px solid rgba(255,255,255,0.6);
+    }
+    .auth-image {
+      width: 45%;
+      background: linear-gradient(145deg, #0b3c5dcc, #1a4b6ecc),
+                  url('https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=2070&auto=format&fit=crop') center/cover;
+      color: white;
+      padding: 50px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+    .auth-image h2 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      text-shadow: 0 4px 15px black;
+    }
+    .auth-form {
+      width: 55%;
+      padding: 50px 40px;
+    }
+    .auth-form h2 {
+      margin-bottom: 20px;
+      font-size: 2.4rem;
+      color: var(--primary);
+    }
+    .auth-form input {
+      width: 100%;
+      padding: 15px 18px;
+      margin: 12px 0;
+      border-radius: 40px;
+      border: 1px solid #d5dce5;
+      font-size: 1rem;
+      transition: 0.3s;
+      background: #f9fbfd;
+    }
+    .auth-form input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(243,156,18,0.2);
+      transform: scale(1.02);
+      outline: none;
+    }
+    .auth-form button {
+      width: 100%;
+      margin-top: 15px;
+      padding: 16px;
+      background: linear-gradient(120deg, var(--primary), #2c577a);
+      border: none;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 15px 25px -10px #0a3144;
+    }
+    .auth-form button:hover {
+      background: linear-gradient(120deg, #164b6e, var(--primary-light));
+      transform: translateY(-4px);
+      box-shadow: 0 25px 35px -10px #062436;
+    }
+    .toggle {
+      margin-top: 20px;
+      text-align: center;
+      color: var(--primary);
+      cursor: pointer;
+      font-weight: 600;
+      text-decoration: underline wavy var(--accent) 1px;
+      transition: 0.3s;
+    }
+    .toggle:hover {
+      color: var(--accent);
+      transform: scale(1.03);
+    }
+
+    /* ===== FEEDBACK ===== */
+    #feedback {
+      background: #eef3f9;
+    }
+    #feedback h2 {
+      text-align: center;
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 30px;
+    }
+    #feedback h2:after {
+      content: '';
+      display: block;
+      width: 100px;
+      height: 5px;
+      background: var(--accent);
+      margin: 16px auto 0;
+      border-radius: 10px;
+    }
+    #feedback form {
+      max-width: 650px;
+      margin: 50px auto 0;
+      background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(8px);
+      padding: 45px;
+      border-radius: 80px 20px 80px 20px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border: 1px solid white;
+    }
+    #feedback form:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+    #feedback input,
+    #feedback textarea {
+      width: 100%;
+      padding: 16px 20px;
+      margin: 15px 0;
+      border-radius: 50px;
+      border: 1px solid #ced9e5;
+      background: white;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    #feedback input:focus,
+    #feedback textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 5px rgba(243,156,18,0.2);
+      outline: none;
+    }
+    #feedback button {
+      background: var(--accent);
+      border: none;
+      padding: 16px 40px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: white;
+      width: 100%;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 10px 25px #d68910;
+    }
+    #feedback button:hover {
+      background: #e67e22;
+      transform: scale(1.02) translateY(-3px);
+      box-shadow: 0 20px 35px #b85e0a;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 24px;
+      font-size: 1.1rem;
+      border-top: 4px solid var(--accent);
+    }
+
+    /* ===== KEYFRAMES ===== */
+    @keyframes floatIn {
+      0% { opacity: 0; transform: translateY(40px) scale(0.95); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes cardFadeIn {
+      0% { opacity: 0; transform: translateY(60px) rotateY(5deg); }
+      100% { opacity: 1; transform: translateY(0) rotateY(0); }
+    }
+    @keyframes pulseGlow {
+      0% { opacity: 0.3; }
+      100% { opacity: 0.8; }
+    }
+
+    /* responsive */
+    @media (max-width: 900px) {
+      nav a { margin-left: 16px; font-size: 0.9rem; }
+      #home h2 { font-size: 3rem; }
+      .auth-box { flex-direction: column; }
+      .auth-image, .auth-form { width: 100%; }
+    }
+    @media (max-width: 600px) {
+      nav { display: none; }
+      header h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1><i class="fas fa-map-marked-alt"></i> Incredible India</h1>
+  <nav>
+    <a href="#home"><i class="fas fa-home"></i> Home</a>
+    <a href="#about"><i class="fas fa-info-circle"></i> About</a>
+    <a href="#explore"><i class="fas fa-globe-asia"></i> Explore</a>
+    <a href="#services"><i class="fas fa-concierge-bell"></i> Services</a>
+    <a href="#auth"><i class="fas fa-user-lock"></i> Login</a>
+    <a href="#feedback"><i class="fas fa-comment-dots"></i> Feedback</a>
+  </nav>
+</header>
+
+<section id="home">
+  <div class="container">
+    <h2>Experience Incredible India</h2>
+    <p><i class="fas fa-quote-left"></i> Heritage, culture, spirituality & breathtaking destinations <i class="fas fa-quote-right"></i></p>
+    <a href="#explore"><button>Explore Now <i class="fas fa-arrow-right"></i></button></a>
+  </div>
+</section>
+
+<section id="explore">
+  <div class="container">
+    <h2>Explore Destinations</h2>
+
+    <div class="explore-grid">
+
+      <!-- Taj Mahal -->
+      <div class="explore-card">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=2070&auto=format&fit=crop">
+        <div class="explore-content">
+          <h3>Taj Mahal, Agra</h3>
+          <p>Symbol of eternal love and one of the Seven Wonders of the World.</p>
+          <button onclick="showSuccessToast('Opening Taj Mahal Guide')">
+            Explore <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Goa -->
+      <div class="explore-card">
+        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=2070&auto=format&fit=crop">
+        <div class="explore-content">
+          <h3>Goa Beaches</h3>
+          <p>Enjoy stunning beaches, nightlife, and Portuguese heritage.</p>
+          <button onclick="showSuccessToast('Opening Goa Guide')">
+            Explore <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Jaipur -->
+      <div class="explore-card">
+        <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=2070&auto=format&fit=crop">
+        <div class="explore-content">
+          <h3>Jaipur, Rajasthan</h3>
+          <p>Discover royal palaces, forts and rich Indian culture.</p>
+          <button onclick="showSuccessToast('Opening Jaipur Guide')">
+            Explore <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Kerala -->
+      <div class="explore-card">
+        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=2070&auto=format&fit=crop">
+        <div class="explore-content">
+          <h3>Kerala Backwaters</h3>
+          <p>Experience nature, houseboats, and peaceful waterways.</p>
+          <button onclick="showSuccessToast('Opening Kerala Guide')">
+            Explore <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT with moving particles -->
+<section id="about">
+  <canvas id="about-canvas"></canvas>
+  <div class="container">
+    <h2>About Us</h2>
+    <p>
+      <i class="fas fa-dharmachakra" style="color: var(--accent); font-size: 2rem; margin-right: 10px;"></i>
+      Incredible India is a premium tourism information platform designed to promote
+      Indian heritage, culture and breathtaking destinations. The website helps travelers
+      explore places, plan journeys and experience India responsibly — with a touch of magic.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES with 3D rotating structure background -->
+<section id="services">
+  <!-- Canvas for Three.js 3D structure -->
+  <canvas id="services-3d-canvas"></canvas>
+
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="card">
+        <i class="fas fa-map-compass"></i>
+        <h3>Destination Guide</h3>
+        <p>Explore famous tourist destinations with detailed insights, hidden gems & local tips.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-route"></i>
+        <h3>Travel Planning</h3>
+        <p>Plan trips with smart route suggestions, seasonal highlights and weather guidance.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-phone-alt"></i>
+        <h3>Tourist Support</h3>
+        <p>Get help with accommodation, local assistance and 24/7 chat support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="auth">
+  <div class="auth-box">
+    <div class="auth-image">
+      <h2>Indian Tourism Portal</h2>
+      <p>Login or register to access personalized travel features & save your favourites.</p>
+    </div>
+    <div class="auth-form">
+      <h2 id="title"><i class="fas fa-sign-in-alt"></i> Login</h2>
+      <input type="text" id="name" placeholder="Full Name" style="display:none">
+      <input type="email" id="email" placeholder="Email Address" >
+      <input type="password" id="password" placeholder="Password" >
+      <input type="password" id="confirm" placeholder="Confirm Password" style="display:none">
+       <div id="form-error" style="
+  color:#ff4d4d;
+  font-size:14px;
+  margin-top:10px;
+  padding-bottom:5px;
+  border-bottom:2px solid #ff4d4d;
+  display:none;
+"></div>
+      <button onclick="submitForm()"><i class="fas fa-paper-plane"></i> Continue</button>
+      <div class="toggle" onclick="toggleForm()"><i class="fas fa-exchange-alt"></i> New user? Register here</div>
+    </div>
+  </div>
+</section>
+
+<section id="feedback">
+  <div class="container">
+    <h2>Feedback</h2>
+    <form>
+      <input type="text" placeholder="Your Name" id="fd-name">
+      <input type="email" placeholder="Your Email" id="fd-email">
+      <textarea rows="4" placeholder="Your Message / suggestions" id="fd-msg"></textarea>
+
+       <div id="fd-error" style="
+  color:#ff4d4d;
+  font-size:14px;
+  margin-top:5px;
+  margin-bottom: 10px;
+  padding-bottom:5px;
+  border-bottom:2px solid #ff4d4d;
+  display:none;
+"></div>
+
+
+      <button type="button" onclick="submitFeedback()">
+  <i class="fas fa-heart"></i> Submit
+</button> 
+   
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h3><i class="fas fa-map-marked-alt"></i> Incredible India</h3>
+      <p>
+        Discover India's rich heritage, culture, spirituality and breathtaking destinations.
+        Your trusted tourism partner.
+      </p>
+
+      <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#explore">Explore</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Top Destinations</h4>
+      <ul>
+        <li>Taj Mahal</li>
+        <li>Goa Beaches</li>
+        <li>Jaipur</li>
+        <li>Kerala</li>
+        <li>Ladakh</li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><i class="fas fa-map-marker-alt"></i> India</li>
+        <li><i class="fas fa-envelope"></i> support@incredibleindia.com</li>
+        <li><i class="fas fa-phone"></i> +91 99999 99999</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- bottom bar -->
+  <div class="footer-bottom">
+    © 2026 Incredible India | All Rights Reserved
+  </div>
+
+</footer>
+<div id="toast-success" class="toast-success">
+  ✅ Successfully Submitted!
+</div>
+
+<!-- Three.js library for 3D -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script>
+  // ---------- TOGGLE LOGIN / REGISTER ----------
+  let login = true;
+  function toggleForm() {
+    login = !login;
+    document.getElementById("name").style.display = login ? "none" : "block";
+    document.getElementById("confirm").style.display = login ? "none" : "block";
+    document.getElementById("title").innerHTML = login ? '<i class="fas fa-sign-in-alt"></i> Login' : '<i class="fas fa-user-plus"></i> Register';
+  }
+
+  function submitFeedback() {
+
+  const name = document.getElementById("fd-name").value.trim();
+  const email = document.getElementById("fd-email").value.trim();
+  const msg = document.getElementById("fd-msg").value.trim();
+  const errorDiv = document.getElementById("fd-error");
+
+  // reset
+  errorDiv.style.display = "none";
+  errorDiv.style.color = "#ff4d4d";
+  errorDiv.style.borderBottom = "2px solid #ff4d4d";
+  errorDiv.innerHTML = "";
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  // Name validation
+  if (name === "") {
+    showFdError("Please enter your name");
+    return;
+  }
+
+  if (name.length < 3) {
+    showFdError("Name must be at least 3 characters");
+    return;
+  }
+
+  // Email validation
+  if (email === "") {
+    showFdError("Please enter your email");
+    return;
+  }
+
+  if (!emailPattern.test(email)) {
+    showFdError("Please enter valid email address");
+    return;
+  }
+
+  // Message validation
+  if (msg === "") {
+    showFdError("Please enter your feedback message");
+    return;
+  }
+
+  if (msg.length < 5) {
+    showFdError("Feedback message too short");
+    return;
+  }
+
+  // Success
+  errorDiv.style.display = "block";
+  errorDiv.style.color = "#00cc66";
+  errorDiv.style.borderBottom = "2px solid #00cc66";
+  errorDiv.innerHTML = "✨ Thank you for your valuable feedback! ✨";
+  showSuccessToast("Feedback Submitted Successfully!");
+   setTimeout(() => {
+    errorDiv.style.display = "none";
+    errorDiv.innerHTML = "";
+  }, 5000);
+
+  // optional reset form
+  document.getElementById("fd-name").value = "";
+  document.getElementById("fd-email").value = "";
+  document.getElementById("fd-msg").value = "";
+}
+
+
+// reusable error function
+function showFdError(message) {
+  const errorDiv = document.getElementById("fd-error");
+  errorDiv.style.display = "block";
+  errorDiv.style.color = "#ff4d4d";
+  errorDiv.style.borderBottom = "2px solid #ff4d4d";
+  errorDiv.innerHTML = message;
+
+   setTimeout(() => {
+    errorDiv.style.display = "none";
+    errorDiv.innerHTML = "";
+  }, 5000);
+}
+
+
+
+
+ function submitForm() {
+
+  const name = document.getElementById("name");
+  const email = document.getElementById("email");
+  const password = document.getElementById("password");
+  const confirm = document.getElementById("confirm");
+  const errorDiv = document.getElementById("form-error");
+
+  const nameVal = name.value.trim();
+  const emailVal = email.value.trim();
+  const passwordVal = password.value.trim();
+  const confirmVal = confirm.value.trim();
+
+  const isRegister = name.style.display !== "none";
+
+  // Reset error div
+  errorDiv.style.display = "none";
+  errorDiv.innerHTML = "";
+  errorDiv.style.color = "#ff4d4d";
+  errorDiv.style.borderBottom = "2px solid #ff4d4d";
+
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  // Register: Name validation
+  if (isRegister && nameVal === "") {
+    showError("Please enter your full name");
+    return;
+  }
+
+  // Email validation
+  if (emailVal === "") {
+    showError("Please enter your email");
+    return;
+  }
+
+  if (!emailPattern.test(emailVal)) {
+    showError("Please enter valid email address");
+    return;
+  }
+
+  // Password validation
+  if (passwordVal === "") {
+    showError("Please enter password");
+    return;
+  }
+
+  if (passwordVal.length < 6) {
+    showError("Password must be at least 6 characters");
+    return;
+  }
+
+  // Register: Confirm password validation
+  if (isRegister) {
+
+    if (confirmVal === "") {
+      showError("Please confirm password");
+      return;
+    }
+
+    if (passwordVal !== confirmVal) {
+      showError("Passwords do not match");
+      return;
+    }
+
+     
+  }
+
+  // Success
+  errorDiv.style.display = "block";
+  errorDiv.style.color = "#00cc66";
+  errorDiv.style.borderBottom = "2px solid #00cc66";
+  errorDiv.innerHTML = "Successfully Registered!";
+
+  if(isRegister){
+      showSuccessToast("register Successful!");
+   }
+   else{
+  showSuccessToast("Login Successful!");
+   }
+  // hide after 5 seconds
+  setTimeout(() => {
+    errorDiv.style.display = "none";
+    errorDiv.innerHTML = "";
+  }, 5000);
+
+}
+
+
+// reusable error function
+function showError(message) {
+  const errorDiv = document.getElementById("form-error");
+  errorDiv.style.display = "block";
+  errorDiv.style.color = "#ff4d4d";
+  errorDiv.style.borderBottom = "2px solid #ff4d4d";
+  errorDiv.innerHTML = message;
+
+  // hide after 5 seconds
+  setTimeout(() => {
+    errorDiv.style.display = "none";
+    errorDiv.innerHTML = "";
+  }, 5000);
+
+}
+  // shrink header on scroll
+  window.addEventListener('scroll', function() {
+    const header = document.querySelector('header');
+    if (window.scrollY > 50) {
+      header.style.padding = '12px 6%';
+      header.style.background = 'rgba(11,60,93,0.95)';
+    } else {
+      header.style.padding = '18px 6%';
+      header.style.background = 'rgba(11,60,93,0.8)';
+    }
+  });
+
+  // feedback button playful text
+  document.querySelector('#feedback button').addEventListener('mouseenter', (e) => {
+    e.target.innerHTML = '<i class="fas fa-smile-wink"></i> Send love';
+  });
+  document.querySelector('#feedback button').addEventListener('mouseleave', (e) => {
+    e.target.innerHTML = '<i class="fas fa-heart"></i> Submit';
+  });
+
+  function showSuccessToast(message){
+
+  const toast = document.getElementById("toast-success");
+
+  toast.innerHTML = "✅ " + message;
+
+  // show animation
+  toast.classList.add("show");
+
+  // hide after 5 sec
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 5000);
+}
+
+  // ---------- ABOUT SECTION PARTICLE CANVAS ----------
+  const canvasAbout = document.getElementById('about-canvas');
+  const ctx = canvasAbout.getContext('2d');
+  let width, height;
+  let particles = [];
+
+  function initParticles() {
+    particles = [];
+    for (let i = 0; i < 45; i++) {
+      particles.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        radius: Math.random() * 5 + 2,
+        speedX: (Math.random() - 0.5) * 0.4,
+        speedY: (Math.random() - 0.5) * 0.3,
+        color: `rgba(243, 156, 18, ${Math.random() * 0.3 + 0.2})`,
+      });
+    }
+  }
+
+  function resizeAboutCanvas() {
+    const aboutSection = document.getElementById('about');
+    width = aboutSection.offsetWidth;
+    height = aboutSection.offsetHeight;
+    canvasAbout.width = width;
+    canvasAbout.height = height;
+    initParticles();
+  }
+
+  function drawParticles() {
+    if (!ctx) return;
+    ctx.clearRect(0, 0, width, height);
+    for (let p of particles) {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+      ctx.fillStyle = p.color;
+      ctx.fill();
+      p.x += p.speedX;
+      p.y += p.speedY;
+      if (p.x < 0) p.x = width;
+      if (p.x > width) p.x = 0;
+      if (p.y < 0) p.y = height;
+      if (p.y > height) p.y = 0;
+    }
+    requestAnimationFrame(drawParticles);
+  }
+
+  window.addEventListener('load', () => {
+    resizeAboutCanvas();
+    drawParticles();
+  });
+  window.addEventListener('resize', resizeAboutCanvas);
+
+  // ---------- 3D STRUCTURE BACKGROUND (Services) ----------
+  const canvas3d = document.getElementById('services-3d-canvas');
+  const renderer = new THREE.WebGLRenderer({ canvas: canvas3d, alpha: true, antialias: true });
+  renderer.setSize(canvas3d.clientWidth, canvas3d.clientHeight);
+  renderer.setPixelRatio(window.devicePixelRatio);
+
+  const scene = new THREE.Scene();
+  scene.background = null; // transparent
+
+  const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 1000);
+  camera.position.set(0, 2, 12);
+  camera.lookAt(0, 0, 0);
+
+  // Lights
+  const ambientLight = new THREE.AmbientLight(0x404060);
+  scene.add(ambientLight);
+  const dirLight = new THREE.DirectionalLight(0xffffff, 0.8);
+  dirLight.position.set(1, 2, 4);
+  scene.add(dirLight);
+  const backLight = new THREE.PointLight(0x446688, 0.5);
+  backLight.position.set(-2, 1, -3);
+  scene.add(backLight);
+
+  // Create a modern 3D structure: a rotating icosahedron + surrounding torus knots
+  const group = new THREE.Group();
+
+  // main central shape: Icosahedron with wireframe + glow
+  const geometryIco = new THREE.IcosahedronGeometry(1.8, 1); // detail 1 gives more faces
+  const materialIco = new THREE.MeshPhongMaterial({
+    color: 0xf39c12,
+    emissive: 0x442200,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.35,
+    shininess: 60
+  });
+  const icoMesh = new THREE.Mesh(geometryIco, materialIco);
+  group.add(icoMesh);
+
+  // outer floating rings (torus knots) for complexity
+  const knotGeo1 = new THREE.TorusKnotGeometry(2.2, 0.28, 128, 16, 3, 4);
+  const knotMat1 = new THREE.MeshStandardMaterial({
+    color: 0x3a6ea5,
+    emissive: 0x112233,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.3
+  });
+  const knot1 = new THREE.Mesh(knotGeo1, knotMat1);
+  knot1.rotation.x = 0.5;
+  knot1.rotation.y = 0.8;
+  group.add(knot1);
+
+  const knotGeo2 = new THREE.TorusKnotGeometry(2.8, 0.18, 64, 8, 2, 3);
+  const knotMat2 = new THREE.MeshStandardMaterial({
+    color: 0xd35400,
+    emissive: 0x331100,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.25
+  });
+  const knot2 = new THREE.Mesh(knotGeo2, knotMat2);
+  knot2.rotation.x = -0.3;
+  knot2.rotation.y = 1.2;
+  group.add(knot2);
+
+  // small floating cubes / stars (extra detail)
+  const starGeo = new THREE.SphereGeometry(0.12, 6);
+  const starMat = new THREE.MeshStandardMaterial({ color: 0xffaa33, emissive: 0x442200 });
+  for (let i = 0; i < 30; i++) {
+    const star = new THREE.Mesh(starGeo, starMat);
+    const angle = (i / 30) * Math.PI * 2;
+    const radius = 3.2 + Math.sin(i*2)*0.5;
+    star.position.set(
+      Math.cos(angle) * radius,
+      Math.sin(angle*2) * 1.5,
+      Math.sin(angle) * radius
+    );
+    group.add(star);
+  }
+
+  scene.add(group);
+
+  function resize3d() {
+    const container = canvas3d.parentElement;
+    const w = container.clientWidth;
+    const h = container.clientHeight;
+    renderer.setSize(w, h);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  }
+  window.addEventListener('resize', resize3d);
+  resize3d();
+
+  function animate3d() {
+    requestAnimationFrame(animate3d);
+    group.rotation.y += 0.0015;
+    group.rotation.x += 0.0003;
+    knot1.rotation.z += 0.001;
+    knot2.rotation.y += 0.002;
+    renderer.render(scene, camera);
+  }
+  animate3d();
+
+
+
+</script>
+
+
+
+</body>
+</html>
